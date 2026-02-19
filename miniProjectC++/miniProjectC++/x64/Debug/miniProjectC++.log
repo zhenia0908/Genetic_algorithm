@@ -1,0 +1,3 @@
+﻿  main.cpp
+C:\Users\Admin\Desktop\c++\miniProjectC++\miniProjectC++\main.cpp(14,15): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  miniProjectC++.vcxproj -> C:\Users\Admin\Desktop\c++\miniProjectC++\x64\Debug\miniProjectC++.exe
